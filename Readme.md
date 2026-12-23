@@ -18,4 +18,4 @@ BioProject: PRJNA1357351
 ### Citation 
 --------------------
 
-TBD
+Myers A, Chandravanshi M, Whitmore LS, Kohrn BF, Negash A, Nguyen DN, Ralli-Jain P, Cruickshank K, Upadhyay AA, Charles T, Edwards CT, Hunter E, Amara RR, Korzeniowski MK, Niu L, Pozharski E, Tolbert WD, Bosinger SE, Kennedy SR, Pazgier M, Derdeyn CA. HIV-1 BG505 SOSIP immunization induced B cell expansion targeting the 465-glycan hole, with neutralizing antibodies exhibiting distinct binding modes and mechanisms of virus inhibition. PLoS Pathog. 2026 Jun 5;22(6):e1014268. doi: 10.1371/journal.ppat.1014268. PMID: 42247468; PMCID: PMC13262937.
